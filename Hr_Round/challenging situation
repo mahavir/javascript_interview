@@ -1,0 +1,17 @@
+Question: Can you describe a challenging situation you faced at work and how you dealt with it?
+
+
+One challenging situation I faced was during a production project where our AWS RDS MySQL
+database was reaching its maximum connection limit, which caused application performance issues.
+
+The application was built using Angular, Node.js, Serverless Framework, and AWS services. 
+As the traffic increased, the existing database instance was struggling to handle 
+concurrent connections.
+
+I investigated the issue by analysing CloudWatch metrics, database connection usage, and Lambda execution behaviour. I identified that the existing RDS instance had reached its connection capacity.
+
+As an immediate solution, we upgraded the RDS instance from t3.micro to t3.medium, which stabilised the application. I also reviewed the database connection management to identify opportunities for optimisation.
+
+This experience reinforced the importance of monitoring infrastructure, proactive capacity planning, and designing scalable serverless applications.
+
+What I learned: Instead of focusing only on application code, I learned to investigate the complete system, including infrastructure, database performance, and scalability, to resolve production issues effectively
