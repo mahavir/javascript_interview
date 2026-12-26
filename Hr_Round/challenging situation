@@ -8,10 +8,14 @@ The application was built using Angular, Node.js, Serverless Framework, and AWS 
 As the traffic increased, the existing database instance was struggling to handle 
 concurrent connections.
 
-I investigated the issue by analysing CloudWatch metrics, database connection usage, and Lambda execution behaviour. I identified that the existing RDS instance had reached its connection capacity.
+I investigated the issue by analysing CloudWatch metrics, database connection usage, and Lambda execution behaviour. 
+I identified that the existing RDS instance had reached its connection capacity.
 
-As an immediate solution, we upgraded the RDS instance from t3.micro to t3.medium, which stabilised the application. I also reviewed the database connection management to identify opportunities for optimisation.
+As an immediate solution, we upgraded the RDS instance from t3.micro to t3.medium, which stabilised the application. 
+I also reviewed the database connection management to identify opportunities for optimisation.
 
-This experience reinforced the importance of monitoring infrastructure, proactive capacity planning, and designing scalable serverless applications.
+This experience reinforced the importance of monitoring infrastructure, proactive capacity planning,
+and designing scalable serverless applications.
 
-What I learned: Instead of focusing only on application code, I learned to investigate the complete system, including infrastructure, database performance, and scalability, to resolve production issues effectively
+What I learned: Instead of focusing only on application code, I learned to investigate the complete system,
+including infrastructure, database performance, and scalability, to resolve production issues effectively
