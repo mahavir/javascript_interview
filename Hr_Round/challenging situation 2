@@ -1,15 +1,21 @@
 Interview question: Describe a challenging situation you faced at work and how you dealt with it.
 Answer:
 
-One challenging situation I faced was in the Roezy production project, where our website suddenly became inaccessible due to an AWS security-related restriction.
+One challenging situation I faced was in the Roezy production project, where our website suddenly became inaccessible 
+due to an AWS security-related restriction.
 
-During the investigation, we discovered that AWS had identified unauthorised access associated with our IAM user and blocked the user's access.
+During the investigation, we discovered that AWS had identified unauthorised access associated with our
+IAM user and blocked the user's access.
 
-I investigated the issue and coordinated with our AWS team. As a resolution, we created a new IAM user with appropriate permissions and enabled Multi-Factor Authentication (MFA) to improve account security.
+I investigated the issue and coordinated with our AWS team. As a resolution, we created a new IAM user with 
+appropriate permissions and enabled Multi-Factor Authentication (MFA) to improve account security.
 
-We then informed the AWS team about the new IAM user and the security changes. After the AWS team reviewed and restored the required access, our website started working again.
+We then informed the AWS team about the new IAM user and the security changes. After the AWS team reviewed and 
+restored the required access, our website started working again.
 
-This experience taught me the importance of AWS security, IAM user management, MFA, and coordination during production incidents.
+This experience taught me the importance of AWS security, IAM user management, MFA, and coordination 
+during production incidents.
+
 Possible follow-up interview questions
 1. What is IAM in AWS?
 
@@ -21,4 +27,5 @@ MFA stands for Multi-Factor Authentication. It adds an additional security layer
 
 3. How did you prevent this issue in the future?
 
-We improved access management by using MFA, reviewing IAM permissions, and coordinating AWS access changes with the authorised AWS team.
+We improved access management by using MFA, reviewing IAM permissions, and coordinating AWS access changes with the
+authorised AWS team.
