@@ -1,6 +1,6 @@
 function  factorial(n){
     if(n < 0){
-        return "Factorial not not define";
+        return "Factorial is not defined for negative numbers";
     }
     else if( n < 2)
         return 1; 
