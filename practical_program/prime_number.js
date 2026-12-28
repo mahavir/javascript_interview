@@ -5,7 +5,7 @@ isPrime = true;
         isPrime = false;
     }   
     else{
-            for(i=2; i < myNumber; i++){
+            for(let i=2; i < myNumber; i++){
                 if(myNumber % i == 0){
                     isPrime = false;
                   
