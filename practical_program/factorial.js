@@ -1,9 +1,11 @@
 function  factorial(n){
-    if(n == 1){
+    if(n < 0){
+        return "Factorial not not define";
+    }
+    else if( n < 2)
         return 1; 
     }
     else{
-
         return n + factorial(n-1);
     }
 }
