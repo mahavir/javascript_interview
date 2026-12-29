@@ -1,1 +1,9 @@
+function isAnagram(str1, str2) {
+    const sortLetters = str =>
+        str.toLowerCase().replace(/\s/g, "").split("").sort().join("");
 
+    return sortLetters(str1) === sortLetters(str2);
+}
+
+console.log(isAnagram("listen", "silent")); // true
+console.log(isAnagram("hello", "world"));   // false
