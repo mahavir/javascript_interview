@@ -1,9 +1,16 @@
-function isAnagram(str1, str2) {
-    const sortLetters = str =>
-        str.toLowerCase().replace(/\s/g, "").split("").sort().join("");
-
-    return sortLetters(str1) === sortLetters(str2);
+function checkAnagrams(str1,str2){
+   str1Sort = str1.toLowerCase().replace(/\s/g,"").split("").sort().join("");
+    str2Sort = str2.toLowerCase().replace(/\s/g,"").split("").sort().join("");
+   console.log(str1Sort);
+   console.log(str2Sort);
+   if(str1Sort == str2Sort){
+      return "This is anagrams";
+   }else{
+      return "This is not anagrams";
+   }
 }
 
-console.log(isAnagram("listen", "silent")); // true
-console.log(isAnagram("hello", "world"));   // false
+str1 = "helle";
+str2 = "oellh";
+console.log(checkAnagrams(str1,str2));
+
